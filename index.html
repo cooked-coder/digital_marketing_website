@@ -1,0 +1,582 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AURELIA | Creative Digital Marketing Agency</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;700&amp;family=Geist:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-secondary": "#313030",
+                        "surface-container-low": "#1a1c1c",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#c4c7c7",
+                        "secondary": "#c8c6c5",
+                        "surface-container-lowest": "#0c0f0f",
+                        "surface-container-highest": "#333535",
+                        "surface-bright": "#37393a",
+                        "surface-container-high": "#282a2b",
+                        "primary": "#c8c6c5",
+                        "on-surface": "#e2e2e2",
+                        "on-error": "#690005",
+                        "surface": "#121414",
+                        "on-tertiary-fixed-variant": "#4d1a00",
+                        "tertiary": "#ff7819",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#333535",
+                        "inverse-primary": "#5f5e5e",
+                        "inverse-on-surface": "#2f3131",
+                        "outline-variant": "#444748",
+                        "on-tertiary-container": "#ff7819",
+                        "surface-container": "#1e2020",
+                        "tertiary-fixed": "#ff8e3d",
+                        "error-container": "#93000a",
+                        "background": "#121414",
+                        "on-tertiary": "#2e1000",
+                        "inverse-surface": "#e2e2e2",
+                        "secondary-fixed": "#e5e2e1",
+                        "primary-fixed": "#e5e2e1",
+                        "tertiary-container": "#1e0b00",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "surface-tint": "#c8c6c5",
+                        "tertiary-fixed-dim": "#ff7819",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-primary-container": "#7e7c7c",
+                        "on-primary": "#313030",
+                        "outline": "#8e9192",
+                        "secondary-container": "#474746",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-background": "#e2e2e2",
+                        "surface-dim": "#121414",
+                        "on-tertiary-fixed": "#240a00",
+                        "primary-container": "#111111",
+                        "secondary-fixed-dim": "#c8c6c5"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "section-gap": "160px",
+                        "margin-mobile": "24px",
+                        "gutter": "24px",
+                        "container-max": "1440px"
+                    },
+                    fontFamily: {
+                        "display-2xl": ["Bebas Neue"],
+                        "label-mono": ["Geist"],
+                        "headline-lg-mobile": ["Bebas Neue"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-xl": ["Bebas Neue"],
+                        "headline-lg": ["Bebas Neue"],
+                        headline: ["Bebas Neue"],
+                        display: ["Bebas Neue"],
+                        body: ["Inter"],
+                        label: ["Geist"]
+                    },
+                    fontSize: {
+                        "display-2xl": ["140px", {lineHeight: "125px", letterSpacing: "-0.02em", fontWeight: "400"}],
+                        "label-mono": ["12px", {lineHeight: "16px", letterSpacing: "0.1em", fontWeight: "500"}],
+                        "headline-lg-mobile": ["48px", {lineHeight: "48px", fontWeight: "400"}],
+                        "body-md": ["16px", {lineHeight: "24px", fontWeight: "400"}],
+                        "body-lg": ["20px", {lineHeight: "32px", fontWeight: "400"}],
+                        "display-xl": ["120px", {lineHeight: "110px", fontWeight: "400"}],
+                        "headline-lg": ["64px", {lineHeight: "64px", fontWeight: "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            cursor: none;
+        }
+        .marquee-container {
+            display: flex;
+            overflow: hidden;
+            white-space: nowrap;
+            user-select: none;
+        }
+        .marquee-content {
+            display: flex;
+            animation: marquee 20s linear infinite;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .text-outline {
+            -webkit-text-stroke: 1px #e2e2e2;
+            color: transparent;
+        }
+        .text-stroke-neon {
+            -webkit-text-stroke: 2px #ff7819;
+            color: transparent;
+        }
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .bg-grid {
+            background-image: radial-gradient(circle, #333535 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .section-blend-gradient {
+            background: linear-gradient(to bottom, #121414, #0c0f0f);
+            position: relative;
+        }
+        .section-blend-gradient::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+            background: linear-gradient(to bottom, transparent, #0c0f0f);
+        }
+    </style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background text-on-background selection:bg-tertiary selection:text-tertiary-container bg-grid">
+<!-- Hero Three.js Container for initial shapes (optional to keep or replace) -->
+<div class="fixed inset-0 w-full h-full pointer-events-none opacity-20 z-0" id="threejs-container"><canvas data-engine="three.js r160" width="1600" height="7893" style="display: block; width: 1280px; height: 6315px;"></canvas></div>
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#121414] border-b border-[#444748] px-6 md:px-16 py-3 flex justify-between items-center" style="margin: 0 auto; left: 0; right: 0; max-width: 1600px;">
+    <div class="text-2xl md:text-3xl text-[#e2e2e2] uppercase antialiased" style="font-family: 'Bebas Neue', sans-serif; line-height: 1.1; padding-bottom: 4px; padding-top: 4px; letter-spacing: 1px;">AURELIA</div>
+    <div class="hidden md:flex gap-8 lg:gap-12 items-center absolute left-1/2 -translate-x-1/2">
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="index.html">Home</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="services.html">Services</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="portfolio.html">Portfolio</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="about.html">About Us</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="contact.html">Contact</a>
+    </div>
+    <button class="bg-[#ff7819] text-[#121414] font-bold text-[10px] px-8 py-2 transition-transform hover:scale-105 active:scale-95 uppercase tracking-widest antialiased" style="font-family: 'Geist', sans-serif;">
+        START A PROJECT
+    </button>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-[650px] flex items-center overflow-hidden border-b border-outline-variant pt-32 pb-32">
+
+<div class="px-margin-desktop grid grid-cols-12 w-full relative z-10 gap-8">
+<div class="col-span-12 lg:col-span-7 flex flex-col justify-center">
+<h1 class="flex flex-col">
+<span class="font-display-2xl text-display-2xl leading-[0.85] uppercase">GROW YOUR</span>
+<span class="font-display-2xl text-display-2xl leading-[0.85] uppercase text-outline">BUSINESS WITH</span>
+<span class="font-display-2xl text-display-2xl leading-[0.85] uppercase text-tertiary">AI-POWERED</span>
+<span class="font-display-2xl text-display-2xl leading-[0.85] uppercase text-stroke-neon">MARKETING</span>
+</h1>
+<div class="mt-6 flex flex-wrap gap-8 items-center">
+<button onclick="window.location.href='contact.html'" class="bg-tertiary text-on-tertiary px-8 py-3 font-display-xl text-3xl hover:brightness-110 transition-all tracking-widest">GET STARTED</button>
+<div class="hidden sm:flex flex-col max-w-[240px]">
+<p class="font-body-md text-on-surface-variant text-sm">Empowering brands through provocative design and technical excellence since 2018.</p>
+</div>
+<div class="animate-bounce ml-4"><span class="material-symbols-outlined text-tertiary text-4xl" style="font-variation-settings: &quot;FILL&quot; 1; filter: drop-shadow(rgb(255, 120, 25) 0px 0px 10px);">star</span></div>
+</div>
+</div>
+<div class="hidden lg:flex col-span-12 lg:col-span-5 items-center justify-center relative">
+    <img src="hero_graphic.png" alt="Decorative retro tech collage" class="w-full max-w-[600px] h-auto object-contain drop-shadow-[0_0_30px_rgba(255,120,25,0.15)] hover:scale-105 transition-transform duration-500 ease-in-out rounded-lg" style="mix-blend-mode: lighten;">
+</div>
+</div>
+</header>
+<!-- Marquee -->
+<div class="bg-tertiary py-8 border-b border-outline-variant overflow-hidden z-10 relative">
+<div class="marquee-container">
+<div class="marquee-content gap-12">
+<span class="font-display-xl text-headline-lg text-tertiary-container">SEO ★ STRATEGY ★ BRANDING ★ UI/UX ★ META ADS ★ WEB DESIGN ★ CONTENT PRODUCTION ★</span>
+<span class="font-display-xl text-headline-lg text-tertiary-container">SEO ★ STRATEGY ★ BRANDING ★ UI/UX ★ META ADS ★ WEB DESIGN ★ CONTENT PRODUCTION ★</span>
+</div>
+</div>
+</div>
+<!-- Services Section -->
+<section class="py-section-gap px-margin-desktop relative z-10 bg-background">
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 lg:col-span-4 mb-12">
+<p class="font-label-mono text-label-mono text-tertiary uppercase mb-2">Capabilities</p>
+<h2 class="font-display-xl text-display-xl uppercase">Our Expertise</h2>
+<p class="font-body-lg text-on-surface-variant mt-6">We don't just build websites; we engineer digital experiences that convert attention into loyalty.</p>
+</div>
+<div class="col-span-12 lg:col-span-8 grid grid-cols-2 gap-4">
+<div class="col-span-2 md:col-span-1 bg-surface-container-low p-10 border border-outline-variant hover:border-tertiary transition-colors group">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-6">search</span>
+<h3 class="font-display-xl text-headline-lg uppercase mb-4">Precision SEO</h3>
+<p class="font-body-md text-on-surface-variant">Dominating SERPs through technical audit, semantic indexing, and high-authority link acquisition.</p>
+<div class="mt-8 border-t border-outline-variant pt-4 flex justify-between items-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-label-mono text-xs uppercase">Learn More</span>
+<span class="material-symbols-outlined">north_east</span>
+</div>
+</div>
+<div class="col-span-2 md:col-span-1 bg-tertiary p-10 border border-tertiary transition-transform hover:scale-[1.02]">
+<span class="material-symbols-outlined text-tertiary-container text-4xl mb-6">ads_click</span>
+<h3 class="font-display-xl text-headline-lg uppercase text-tertiary-container mb-4">Paid Performance</h3>
+<p class="font-body-md text-on-tertiary-fixed-variant">Aggressive ROI scaling via Meta Ads, Google Ads, and TikTok commerce strategies.</p>
+<div class="mt-8 border-t border-on-tertiary-fixed-variant pt-4 flex justify-between items-center">
+<span class="font-label-mono text-xs uppercase text-tertiary-container">Contact Sales</span>
+<span class="material-symbols-outlined text-tertiary-container">north_east</span>
+</div>
+</div>
+<div class="col-span-2 bg-surface-container-low p-10 border border-outline-variant hover:border-tertiary transition-colors group relative overflow-hidden">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="flex-1">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-6">view_quilt</span>
+<h3 class="font-display-xl text-headline-lg uppercase mb-4">Product Design</h3>
+<p class="font-body-md text-on-surface-variant max-w-md">High-fidelity UI/UX systems that bridge the gap between technical complexity and human emotion.</p>
+</div>
+<div class="w-full md:w-1/2 aspect-video bg-surface-container-high border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A minimalist bento grid UI design..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5o65kwDeE-818-hJrPbsnTiC0wqQ5KqCRjbr_3jYFz0JZf24kv_wlFqoH413_5t0UGlcRWwt8H0NFN1tY4vULoTEkPyHkUTetH0Mu4aiPkUlmG_1rAqE28MBRCVZWdtitWlEENw8Idu8eY8icxlZGX6fynm99k8YHy_q0MiYW7_BS7y7OQfIkYowJEXA_-2v_5z8-m7aYvcU0lRS-AyzPo7OJzM1w4MyU4mT9b2SlgBNeZ3XAwjWX_Q">
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Refined Blend/Transition Section -->
+<div class="h-40 bg-background relative z-10 overflow-hidden">
+<div class="absolute inset-0 opacity-10 bg-grid"></div>
+<div class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-tertiary to-transparent"></div>
+</div>
+<!-- About Section -->
+<section class="bg-surface-container-lowest py-section-gap px-margin-desktop border-y border-outline-variant overflow-hidden relative z-10">
+<div class="grid grid-cols-12 gap-gutter items-center">
+<div class="col-span-12 lg:col-span-6 reveal-on-scroll visible">
+<h2 class="font-display-2xl text-display-xl uppercase leading-[0.9]">Creativity <br>Meets <br><span class="text-tertiary">Performance.</span></h2>
+<div class="mt-12 space-y-12 max-w-lg">
+<div>
+<div class="flex justify-between mb-4">
+<span class="font-label-mono uppercase text-sm">Campaign Success</span>
+<span class="font-label-mono text-tertiary">95%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high">
+<div class="h-full bg-tertiary w-[95%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-4">
+<span class="font-label-mono uppercase text-sm">ROI Improvement</span>
+<span class="font-label-mono text-tertiary">90%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high">
+<div class="h-full bg-tertiary w-[90%]"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-6 relative mt-16 lg:mt-0 reveal-on-scroll visible">
+<div class="relative z-10 border-8 border-surface-container-low p-4 bg-background">
+<img class="w-full h-auto grayscale transition-all hover:grayscale-0 duration-500" data-alt="A detailed close-up shot of a modern, creative studio environment..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADJk0gtoHY8p_sobN86Oe_2knt7xmzba9IkGtBcFRh6PbZvXDOSnYcReBBi89sEYE0CtgxGBj13cYdl8tcuvpBHzIBKOYnnt31fJGrU2k6WO5lG0qsPO0AM1BkHLdPSauFw8LGVrMvTil5kBPxOV0icMEnhuqArCgRImRpgxTmMZfq0aBWYygwe3fPpsbYrPD37BDZJynkdG1r0SdhAo0eRV0yxyBGJy6bzTqIuSYcix8EOgAtNWO6Lw">
+</div>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="py-section-gap px-margin-desktop relative z-10">
+<div class="flex justify-between items-end mb-16">
+<div>
+<p class="font-label-mono text-label-mono text-tertiary uppercase mb-2">Recent Cases</p>
+<h2 class="font-display-xl text-display-xl uppercase">Selected Work</h2>
+</div>
+<a class="font-label-mono text-sm uppercase border-b border-tertiary pb-1 hover:text-tertiary transition-colors" href="#">View Archives</a>
+</div>
+<!-- Magazine Style Grid -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Project 1 -->
+<div class="col-span-12 md:col-span-8 group overflow-hidden cursor-pointer">
+<div class="aspect-[16/9] overflow-hidden bg-surface-container-high border border-outline-variant">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A cinematic project showcase..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2SY6_IwZiPneLaK5pvV_Tl707NcLhWx2n3rl3BkHwiZ5r8i6hGtxSWMoiBFVeVpZk-2JduUhlA134SrIQprwfGktx98OwZzrHSCNiDN-YQxgLcHUf_2BhbPGDgsOgMvWylc_dPiMfv_zIxn4BX0hYcF90nLtr1xeQucAMv9t3zL3v79s07HKLS37Iw2JicLGoQatvHVMeAD1cmU0EOrV_hXVyWM4v_fUyFHTH18v7Lnl72t4vPG59hg">
+</div>
+<div class="mt-6 flex justify-between">
+<div>
+<p class="font-label-mono text-xs uppercase opacity-60 mb-1">01 / BRAND IDENTITY</p>
+<h4 class="font-display-xl text-headline-lg uppercase group-hover:text-tertiary transition-colors">NEON VELVET</h4>
+</div>
+<span class="material-symbols-outlined text-4xl">arrow_outward</span>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="col-span-12 md:col-span-4 group overflow-hidden cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-high border border-outline-variant">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A creative advertising campaign..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAVxi7vsBmlIALyLW_5DiNt5U6_teBQ4-RvzQH6pvYFksBvyRCLiCo5oA-V4t0JRBSCmfULn3Xn7ZX9LFY--yZY-07pPmFdkTs3QjPpZPKByPlSk1rTwmYk1C9XDhbdHCSkZz5HzMCQO4uCoW2pQXaUNppMpvwD721ixg01kgeFjxEqHr4ubVybDrozK7G5DF7ZRQ-fOkDFbWP3EKo_p2LO9NxkmymjplYhFNuIicr7pgTFtze_sOQWw">
+</div>
+<div class="mt-6">
+<p class="font-label-mono text-xs uppercase opacity-60 mb-1">02 / CAMPAIGN</p>
+<h4 class="font-display-xl text-headline-lg uppercase group-hover:text-tertiary transition-colors">ORBITAL CORE</h4>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="col-span-12 md:col-span-4 group overflow-hidden cursor-pointer md:-mt-32">
+<div class="aspect-square overflow-hidden bg-surface-container-high border border-outline-variant">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A modern web interface..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDahNb0yevgRc33xUT_LFRjc9L2eKaTySQPicqBmn_U1eNBCzBSfrYnbrBllv6cYtK9zSZk-WDpiS2PayOihUePLDyLHo0LLpVpshKh0DRWB8wDbyNN3IGurA0W78-INDqiSAIxsasc-a56hEcTeTktn99JJUkIMIsfsujWsDhCORpKSdN4WTT3sexiy23H8q4Ficiy5u8T1wrOfgmmA80DnNvE6bvVc5wk9_syQGeXStfH48ifnCSWQA">
+</div>
+<div class="mt-6">
+<p class="font-label-mono text-xs uppercase opacity-60 mb-1">03 / PRODUCT DESIGN</p>
+<h4 class="font-display-xl text-headline-lg uppercase group-hover:text-tertiary transition-colors">VANGUARD HAUS</h4>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="col-span-12 md:col-span-8 group overflow-hidden cursor-pointer">
+<div class="aspect-[16/9] overflow-hidden bg-surface-container-high border border-outline-variant">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A dynamic motion graphics still..." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO5pv1Da7se6UGLHZi2eqmK4Mm0g8ryesCeHKs2j2HZU9L8m8zhDNM-WU_2kcNxZGOwvDMMAb6WEXvDMJh9b1QetfrNc27BqgLtzwT0V1BJBYHWg25S9FhM4cTZqnQ5Vkj9Ca-rPeBubfpzhKMjKwqdo3xW52b--02us3H7SOMYYW9vKoFkTGF7zsdunSi_flgrAWJYnipLzO5KB-DeNBbGPm1bt-zXgh65vmLdOX8iQvSTAqfVqH31g">
+</div>
+<div class="mt-6 flex justify-between">
+<div>
+<p class="font-label-mono text-xs uppercase opacity-60 mb-1">04 / MOTION GRAPHICS</p>
+<h4 class="font-display-xl text-headline-lg uppercase group-hover:text-tertiary transition-colors">FLUID DYNAMICS</h4>
+</div>
+<span class="material-symbols-outlined text-4xl">arrow_outward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA / Contact Section -->
+<section class="bg-tertiary py-section-gap px-margin-desktop border-t border-outline-variant relative z-10">
+<div class="grid grid-cols-12 gap-gutter items-center">
+<div class="col-span-12 lg:col-span-7">
+<h2 class="font-display-2xl text-display-2xl uppercase text-tertiary-container leading-[0.85]">Let's Build <br>Something <br>Incredible</h2>
+</div>
+<div class="col-span-12 lg:col-span-5 bg-background p-12 border border-outline-variant">
+<form id="contactForm" class="space-y-8">
+<div>
+<label class="font-label-mono uppercase text-xs text-on-surface-variant block mb-2">Your Name</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-tertiary focus:ring-0 text-headline-lg font-display-xl py-2 px-0 text-on-surface" placeholder="JONATHAN DOE" type="text" required>
+</div>
+<div>
+<label class="font-label-mono uppercase text-xs text-on-surface-variant block mb-2">Inquiry Type</label>
+<div class="relative w-full" id="custom-select-container">
+<input type="hidden" name="inquiryType" id="inquiryTypeInput" value="BRANDING">
+<button type="button" id="custom-select-trigger" class="w-full flex justify-between items-center bg-transparent border-0 border-b border-outline-variant focus:border-tertiary focus:outline-none text-headline-lg font-display-xl py-2 px-0 text-on-surface text-left cursor-pointer transition-colors group">
+<span id="custom-select-value">BRANDING</span>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-tertiary transition-all duration-300" id="custom-select-icon">keyboard_arrow_down</span>
+</button>
+<div id="custom-select-dropdown" class="absolute top-full left-0 w-full bg-[#161616] border border-outline-variant mt-2 z-50 opacity-0 invisible translate-y-[-10px] transition-all duration-300 shadow-2xl">
+<ul class="py-2 m-0 list-none">
+<li><button type="button" class="w-full text-left px-6 py-3 font-display-xl text-headline-lg text-on-surface hover:bg-[#1a1c1c] hover:text-tertiary transition-colors" data-value="BRANDING">BRANDING</button></li>
+<li><button type="button" class="w-full text-left px-6 py-3 font-display-xl text-headline-lg text-on-surface hover:bg-[#1a1c1c] hover:text-tertiary transition-colors" data-value="SEO &amp; ADS">SEO &amp; ADS</button></li>
+<li><button type="button" class="w-full text-left px-6 py-3 font-display-xl text-headline-lg text-on-surface hover:bg-[#1a1c1c] hover:text-tertiary transition-colors" data-value="WEB DESIGN">WEB DESIGN</button></li>
+<li><button type="button" class="w-full text-left px-6 py-3 font-display-xl text-headline-lg text-on-surface hover:bg-[#1a1c1c] hover:text-tertiary transition-colors" data-value="FULL STRATEGY">FULL STRATEGY</button></li>
+</ul>
+</div>
+</div>
+</div>
+<button id="submitBtn" type="submit" class="w-full bg-tertiary text-tertiary-container py-6 font-display-xl text-headline-lg hover:brightness-110 transition-all uppercase tracking-widest mt-8">Send Request</button>
+<div id="successMessage" class="hidden text-tertiary font-label-mono uppercase tracking-widest text-center mt-6 border border-tertiary/20 bg-tertiary/10 py-4">Message sent successfully!</div>
+</form>
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const btn = document.getElementById('submitBtn');
+        const msg = document.getElementById('successMessage');
+        
+        btn.innerHTML = 'Sending...';
+        btn.classList.add('opacity-50', 'cursor-not-allowed');
+        
+        setTimeout(() => {
+            btn.classList.add('hidden');
+            msg.classList.remove('hidden');
+            document.getElementById('contactForm').reset();
+            document.getElementById('custom-select-value').innerText = 'BRANDING';
+        }, 800);
+    });
+</script>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full relative z-10">
+<div class="grid grid-cols-12 gap-gutter px-margin-desktop py-section-gap w-full">
+<div class="col-span-12 lg:col-span-6">
+<div class="font-display-xl text-display-xl text-on-surface-variant opacity-20 uppercase mb-8">AURELIA</div>
+<p class="font-label-mono text-label-mono max-w-sm">Global creative HQ based in the digital cloud. We operate at the intersection of provocation and performance.</p>
+</div>
+<div class="col-span-12 md:col-span-3">
+<h5 class="font-label-mono uppercase text-tertiary mb-6">Directory</h5>
+<ul class="space-y-4 font-label-mono text-label-mono text-on-surface-variant">
+<li class=""><a class="hover:text-tertiary transition-all opacity-80 hover:opacity-100" href="#">Our Story</a></li>
+<li class=""><a class="hover:text-tertiary transition-all opacity-80 hover:opacity-100" href="#">Work Portfolio</a></li>
+<li class=""><a class="hover:text-tertiary transition-all opacity-80 hover:opacity-100" href="#">Career Deck</a></li>
+<li class=""><a class="hover:text-tertiary transition-all opacity-80 hover:opacity-100" href="contact.html">Contact Point</a></li>
+</ul>
+</div>
+<div class="col-span-12 md:col-span-3">
+<h5 class="font-label-mono uppercase text-tertiary mb-6">Socials</h5>
+<ul class="space-y-4 font-label-mono text-label-mono text-on-surface-variant">
+<li class=""><a class="hover:text-tertiary transition-all opacity-80 hover:opacity-100" href="#">Instagram</a></li>
+<li class=""><a class="hover:text-tertiary transition-all opacity-80 hover:opacity-100" href="#">LinkedIn</a></li>
+<li class=""><a class="hover:text-tertiary transition-all opacity-80 hover:opacity-100" href="#">Twitter</a></li>
+<li class=""><a class="hover:text-tertiary transition-all opacity-80 hover:opacity-100" href="#">Vimeo</a></li>
+</ul>
+</div>
+</div>
+<div class="px-margin-desktop py-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center font-label-mono text-[10px] text-on-surface-variant opacity-60">
+<span class="">© 2024 AURELIA CREATIVE. ALL RIGHTS RESERVED.</span>
+<div class="flex gap-8 mt-4 md:mt-0">
+<a href="#" class="">PRIVACY POLICY</a>
+<a href="#" class="">TERMS OF USE</a>
+</div>
+</div>
+</footer>
+<script>
+        // Background Three.js Scene Implementation
+        (function() {
+            const container = document.getElementById('threejs-container');
+            const width = container.clientWidth || window.innerWidth;
+            const height = container.clientHeight || window.innerHeight;
+
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(75, width / height, 0.1, 1000);
+            const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+
+            renderer.setSize(width, height);
+            renderer.setPixelRatio(window.devicePixelRatio);
+            container.appendChild(renderer.domElement);
+
+            const group = new THREE.Group();
+            scene.add(group);
+
+            const shapes = [];
+            const geometryTypes = [
+              new THREE.TorusKnotGeometry(0.5, 0.2, 100, 16),
+              new THREE.IcosahedronGeometry(0.6, 0),
+              new THREE.OctahedronGeometry(0.5, 0)
+            ];
+
+            const materials = [
+              new THREE.MeshStandardMaterial({ color: 0xff7819, roughness: 0.2, metalness: 0.8 }),
+              new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.1, metalness: 0.9 })
+            ];
+
+            for (let i = 0; i < 6; i++) {
+              const geo = geometryTypes[Math.floor(Math.random() * geometryTypes.length)];
+              const mat = materials[Math.floor(Math.random() * materials.length)];
+              const mesh = new THREE.Mesh(geo, mat);
+              
+              mesh.position.set(
+                (Math.random() - 0.5) * 15,
+                (Math.random() - 0.5) * 10,
+                -Math.random() * 10
+              );
+              
+              mesh.rotation.set(Math.random() * Math.PI, Math.random() * Math.PI, 0);
+              
+              mesh.userData.velocity = {
+                x: (Math.random() - 0.5) * 0.002,
+                y: (Math.random() - 0.5) * 0.002,
+                rotX: (Math.random() - 0.5) * 0.005,
+                rotY: (Math.random() - 0.5) * 0.005
+              };
+              
+              group.add(mesh);
+              shapes.push(mesh);
+            }
+
+            camera.position.z = 10;
+
+            function animate() {
+              requestAnimationFrame(animate);
+              
+              shapes.forEach(mesh => {
+                mesh.position.x += mesh.userData.velocity.x;
+                mesh.position.y += mesh.userData.velocity.y;
+                mesh.rotation.x += mesh.userData.velocity.rotX;
+                mesh.rotation.y += mesh.userData.velocity.rotY;
+              });
+              
+              renderer.render(scene, camera);
+            }
+
+            window.addEventListener('resize', () => {
+              const w = container.clientWidth || window.innerWidth;
+              const h = container.clientHeight || window.innerHeight;
+              camera.aspect = w / h;
+              camera.updateProjectionMatrix();
+              renderer.setSize(w, h);
+            });
+
+            animate();
+        })();
+
+        // Reveal animation on scroll
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach((el) => {
+            observer.observe(el);
+        });
+        // Custom select dropdown logic
+        const selectContainer = document.getElementById('custom-select-container');
+        const selectTrigger = document.getElementById('custom-select-trigger');
+        const selectDropdown = document.getElementById('custom-select-dropdown');
+        const selectValue = document.getElementById('custom-select-value');
+        const selectInput = document.getElementById('inquiryTypeInput');
+        const selectIcon = document.getElementById('custom-select-icon');
+        const options = selectDropdown.querySelectorAll('button');
+
+        selectTrigger.addEventListener('click', () => {
+            const isOpen = !selectDropdown.classList.contains('invisible');
+            
+            if (isOpen) {
+                selectDropdown.classList.add('invisible', 'opacity-0', 'translate-y-[-10px]');
+                selectIcon.style.transform = 'rotate(0deg)';
+                selectTrigger.style.borderColor = '#444748';
+            } else {
+                selectDropdown.classList.remove('invisible', 'opacity-0', 'translate-y-[-10px]');
+                selectIcon.style.transform = 'rotate(180deg)';
+                selectTrigger.style.borderColor = '#ff7819';
+            }
+        });
+
+        options.forEach(option => {
+            option.addEventListener('click', () => {
+                const value = option.getAttribute('data-value');
+                selectValue.textContent = value;
+                selectInput.value = value;
+                
+                selectDropdown.classList.add('invisible', 'opacity-0', 'translate-y-[-10px]');
+                selectIcon.style.transform = 'rotate(0deg)';
+                selectTrigger.style.borderColor = '#444748';
+            });
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!selectContainer.contains(e.target)) {
+                selectDropdown.classList.add('invisible', 'opacity-0', 'translate-y-[-10px]');
+                selectIcon.style.transform = 'rotate(0deg)';
+                selectTrigger.style.borderColor = '#444748';
+            }
+        });
+    </script>
+
+
+    <script src="cursor.js"></script>
+</body></html>

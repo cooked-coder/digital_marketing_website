@@ -1,0 +1,321 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AURELIA | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;700&amp;family=Geist:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@100..900&amp;family=Geist:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c8c6c5",
+                        "on-primary-fixed": "#1c1b1b",
+                        "secondary": "#c8c6c5",
+                        "on-secondary-fixed-variant": "#474746",
+                        "error": "#ffb4ab",
+                        "surface-container-high": "#282a2b",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "primary-container": "#111111",
+                        "tertiary": "#ff7819",
+                        "error-container": "#93000a",
+                        "surface-dim": "#121414",
+                        "surface-container-lowest": "#0c0f0f",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-primary-fixed-variant": "#474646",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "secondary-container": "#474746",
+                        "primary-fixed": "#e5e2e1",
+                        "tertiary-fixed-dim": "#ff7819",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "surface-variant": "#333535",
+                        "outline-variant": "#444748",
+                        "on-background": "#e2e2e2",
+                        "on-tertiary-fixed": "#240a00",
+                        "surface-container": "#1e2020",
+                        "tertiary-fixed": "#ff8e3d",
+                        "on-primary-container": "#7e7c7c",
+                        "background": "#121414",
+                        "inverse-primary": "#5f5e5e",
+                        "surface-container-highest": "#333535",
+                        "on-tertiary-fixed-variant": "#4d1a00",
+                        "inverse-surface": "#e2e2e2",
+                        "tertiary-container": "#1e0b00",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#c4c7c7",
+                        "surface": "#121414",
+                        "surface-tint": "#c8c6c5",
+                        "surface-container-low": "#1a1c1c",
+                        "surface-bright": "#37393a",
+                        "on-primary": "#313030",
+                        "inverse-on-surface": "#2f3131",
+                        "outline": "#8e9192",
+                        "on-surface": "#e2e2e2",
+                        "on-tertiary-container": "#ff7819",
+                        "on-secondary": "#313030",
+                        "on-error": "#690005",
+                        "on-tertiary": "#2e1000"
+                    },
+                    fontFamily: {
+                        "headline": ["Bebas Neue"],
+                        "display": ["Bebas Neue"],
+                        "body": ["Inter"],
+                        "label": ["Geist"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            cursor: none;
+            overflow-x: hidden;
+        }
+        .text-stroke {
+            -webkit-text-stroke: 1px rgba(255,255,255,0.3);
+            color: transparent;
+        }
+        .reveal-on-hover:hover .reveal-content {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-content {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .marquee {
+            white-space: nowrap;
+            overflow: hidden;
+        }
+        .marquee-content {
+            display: inline-block;
+            animation: marquee 20s linear infinite;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+    </style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background text-on-background font-body selection:bg-tertiary selection:text-on-tertiary">
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#121414] border-b border-[#444748] px-6 md:px-16 py-3 flex justify-between items-center" style="margin: 0 auto; left: 0; right: 0; max-width: 1600px;">
+    <div class="text-2xl md:text-3xl text-[#e2e2e2] uppercase antialiased" style="font-family: 'Bebas Neue', sans-serif; line-height: 1.1; padding-bottom: 4px; padding-top: 4px; letter-spacing: 1px;">AURELIA</div>
+    <div class="hidden md:flex gap-8 lg:gap-12 items-center absolute left-1/2 -translate-x-1/2">
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="index.html">Home</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="services.html">Services</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="portfolio.html">Portfolio</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="about.html">About Us</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="contact.html">Contact</a>
+    </div>
+    <button class="bg-[#ff7819] text-[#121414] font-bold text-[10px] px-8 py-2 transition-transform hover:scale-105 active:scale-95 uppercase tracking-widest antialiased" style="font-family: 'Geist', sans-serif;">
+        START A PROJECT
+    </button>
+</nav>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="relative min-h-[70vh] flex items-end px-6 md:px-16 pb-16 overflow-hidden">
+
+<div class="relative z-10 w-full">
+<p class="font-label text-tertiary uppercase tracking-widest mb-4">// PROJECTS INDEX 001—004</p>
+<h1 class="text-[120px] md:text-[220px] font-headline leading-[0.8] uppercase tracking-tighter block">
+                    SELECTED<br>
+<span class="text-tertiary">WORK</span>
+</h1>
+<div class="mt-12 flex justify-between items-end">
+<div class="max-w-md">
+<p class="text-body-lg text-on-surface-variant">Defining the visual frontier through high-impact design and architectural digital experiences for forward-thinking brands.</p>
+</div>
+<div class="hidden lg:block text-right">
+<span class="material-symbols-outlined text-tertiary text-display-xl animate-bounce">arrow_downward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Marquee -->
+
+<!-- Project Grid -->
+<section class="px-6 md:px-16 py-32 max-w-[1440px] mx-auto">
+<div class="grid grid-cols-12 gap-y-32 md:gap-x-12">
+<!-- Project 1: SYNAPSE -->
+<div class="col-span-12 md:col-span-7 group reveal-on-hover">
+<div class="relative aspect-video bg-surface-container-low overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105" data-alt="A high-contrast conceptual digital art piece representing neural pathways. Glowing neon blue and vibrant lime electric pulses travel through a dark, obsidian-like geometric mesh. The aesthetic is ultra-modern, editorial, and tech-driven, with sharp focus and deep shadows that emphasize the high-voltage atmosphere of a creative digital agency." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-iuyfR3OkaY0hzyFogDN1PNkg2KTKr1eXkUq9eqVL3piHHf0pzIRgXwec2sJSU0xFmqUSmvvyec1PcojzJG0a52TMOZcKautDedOOR-n8RUM3z4z61JwfMDPY7E-338PcdKYsuimCbTFU3s5Rd8RCnh_yAlaA2ytvDUjs8bgy-159HkvjtUxKSzJkDm1Jvual_zGlPYjNBivvkaAo91HAKv8VEBDFbxnFV-iwecXY5s_SGtBhrer6qA">
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+<button class="bg-tertiary text-on-tertiary px-8 py-3 font-headline text-xl uppercase reveal-content">VIEW PROJECT</button>
+</div>
+</div>
+<div class="mt-8 flex justify-between items-start border-t border-outline-variant pt-6">
+<div>
+<h3 class="font-headline text-6xl uppercase tracking-tighter">SYNAPSE: UNLOCK YOUR FLOW</h3>
+<p class="font-label text-on-surface-variant uppercase tracking-widest mt-2">Digital Brand Experience / Web Design</p>
+</div>
+<div class="font-headline text-4xl text-on-surface-variant opacity-50">// 2024</div>
+</div>
+</div>
+<!-- Project 2: ORBITAL CORE -->
+<div class="col-span-12 md:col-start-9 md:col-span-4 mt-0 md:mt-48 group reveal-on-hover">
+<div class="relative aspect-[3/4] bg-surface-container-high overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105" data-alt="A technical and architectural view of a futuristic data hub. Symmetrical metallic structures in dark charcoal tones are highlighted by thin strips of royal blue light. The image captures a sense of massive scale and precision, reflecting a high-tech venture capital brand. The lighting is cold, industrial, and dramatic, aligned with a brutalist digital aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzZ3caBax3qLF6v8hc8mUvvEs744yfXFGIPrKoU28uo-8eA2cE2vyK4ysbz0GAD_peDGSXUOI5GC-useD9JoGL7T8ZjHh0O8njspX8NsYPIg2PdfoPhdnMi35X5OdOxzt5kZ8RVMmDO2LLfnzBz5IkGwiRgHUQ-Uh5SwpqS90Gbj8HC23-SpUy9QCiyQra-r9NUQ_iFauX6-PUJKxk49-k9M_kuH4pq4tvaBVasBc-GeUq3Tlig5WBKA">
+<div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+<span class="material-symbols-outlined text-tertiary text-9xl">play_circle</span>
+</div>
+</div>
+<div class="mt-8 border-t border-outline-variant pt-6">
+<h3 class="font-headline text-5xl uppercase tracking-tighter">ORBITAL CORE</h3>
+<div class="flex justify-between items-center mt-2">
+<p class="font-label text-on-surface-variant uppercase tracking-widest">Tech Venture / 3D Visualization</p>
+<span class="font-headline text-2xl text-on-surface-variant">// 2024</span>
+</div>
+</div>
+</div>
+<!-- Project 3: VANGUARD HAUS -->
+<div class="col-span-12 md:col-span-5 group reveal-on-hover">
+<div class="relative aspect-[4/5] bg-surface-container-lowest overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105" data-alt="Minimalist architectural photograph of a concrete structure with sharp angles and clean lines. The lighting creates strong shadows, emphasizing the brutalist form. A single olive-toned plant stands in the corner, providing a subtle contrast to the raw, gray concrete. The mood is silent, sophisticated, and editorial, suitable for a premium architectural design portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkSbwKv-J3QlQjXNlBZMiIk8-JfvOIf80XEahPEb7Et6Q3MuBkjQ-cp0Df1XavqFY73RfJnqQjX28BB4ZGLWzcaVG8SXplA1Gg5J3_eNbWA4o3-KyvtFY4qvVngwG1zP0lKkP-D80r_vLLjdh6tQztE6CvIfzrqbPcBAdjgqGNcDMBL_AKDV1YxH7epY06Gh_Wyhzn5h--Hlyab8CuqSQo3Qt4Q6YBynBOObYQwZ_ecKHIcbKcUgtUqw">
+</div>
+<div class="mt-8 border-t border-outline-variant pt-6">
+<h3 class="font-headline text-5xl uppercase tracking-tighter">VANGUARD HAUS</h3>
+<div class="flex justify-between items-center mt-2">
+<p class="font-label text-on-surface-variant uppercase tracking-widest">Architecture / Spatial Identity</p>
+<span class="font-headline text-2xl text-on-surface-variant">// 2023</span>
+</div>
+</div>
+</div>
+<!-- Project 4: FLUID DYNAMICS -->
+<div class="col-span-12 md:col-span-7 group reveal-on-hover">
+<div class="relative aspect-video bg-surface-container overflow-hidden cursor-pointer">
+
+<div class="absolute top-8 left-8">
+<div class="bg-tertiary text-on-tertiary font-label px-3 py-1 text-xs uppercase">Experimental</div>
+</div>
+</div>
+<div class="mt-8 flex justify-between items-start border-t border-outline-variant pt-6">
+<div>
+<h3 class="font-headline text-6xl uppercase tracking-tighter">FLUID DYNAMICS</h3>
+<p class="font-label text-on-surface-variant uppercase tracking-widest mt-2">Motion Graphics / Interactive Art</p>
+</div>
+<div class="font-headline text-4xl text-on-surface-variant opacity-50">// 2024</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-tertiary text-on-tertiary py-32 px-6 md:px-16 overflow-hidden relative">
+<div class="max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between items-center gap-16 relative z-10">
+<div class="w-full md:w-2/3">
+<h2 class="font-headline text-[80px] md:text-[140px] leading-none uppercase tracking-tighter mb-12">
+                        LET'S BUILD<br>SOMETHING<br>INCREDIBLE
+                    </h2>
+<form class="space-y-8 max-w-xl">
+<div class="border-b-2 border-on-tertiary/30 pb-4">
+<input class="bg-transparent border-none w-full text-3xl font-headline placeholder:text-on-tertiary/40 focus:ring-0 uppercase" placeholder="YOUR NAME" type="text">
+</div>
+<div class="border-b-2 border-on-tertiary/30 pb-4">
+<input class="bg-transparent border-none w-full text-3xl font-headline placeholder:text-on-tertiary/40 focus:ring-0 uppercase" placeholder="YOUR EMAIL" type="email">
+</div>
+<div class="border-b-2 border-on-tertiary/30 pb-4">
+<textarea class="bg-transparent border-none w-full text-3xl font-headline placeholder:text-on-tertiary/40 focus:ring-0 uppercase" placeholder="PROJECT OVERVIEW" rows="2"></textarea>
+</div>
+<button class="bg-on-tertiary text-tertiary px-12 py-5 font-headline text-3xl uppercase hover:bg-background hover:text-on-background transition-all">SEND SIGNAL</button>
+</form>
+</div>
+<div class="w-full md:w-1/3 flex flex-col items-center md:items-end text-center md:text-right gap-8">
+<div>
+<p class="font-label uppercase tracking-widest mb-2">EMAIL US</p>
+<p class="font-headline text-4xl">HELLO@AURELIA.CREATIVE</p>
+</div>
+<div>
+<p class="font-label uppercase tracking-widest mb-2">LOCATION</p>
+<p class="font-headline text-4xl">BERLIN / NYC / LONDON</p>
+</div>
+<div class="flex gap-4 mt-8">
+<div class="w-16 h-16 rounded-full border border-on-tertiary flex items-center justify-center hover:bg-on-tertiary hover:text-tertiary transition-all cursor-pointer">
+<span class="material-symbols-outlined">north_east</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative Large Text Background -->
+<div class="absolute -bottom-10 -right-20 font-headline text-[400px] leading-none opacity-5 select-none pointer-events-none uppercase">
+                AURELIA
+            </div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest text-tertiary font-body border-t border-outline-variant w-full min-h-[400px] flex flex-col justify-between px-6 md:px-16 py-32 max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div>
+<span class="font-headline text-[120px] text-tertiary leading-none">AURELIA<br>CREATIVE</span>
+</div>
+<div class="flex flex-col md:flex-row gap-16 md:gap-32 text-on-surface-variant font-label uppercase tracking-widest text-sm">
+<div class="flex flex-col gap-4">
+<p class="text-tertiary mb-2">Socials</p>
+<a class="hover:text-tertiary transition-colors" href="#">Instagram</a>
+<a class="hover:text-tertiary transition-colors" href="#">LinkedIn</a>
+<a class="hover:text-tertiary transition-colors" href="#">Vimeo</a>
+<a class="hover:text-tertiary transition-colors" href="#">Behance</a>
+</div>
+<div class="flex flex-col gap-4">
+<p class="text-tertiary mb-2">Agency</p>
+<a class="hover:text-tertiary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-tertiary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-tertiary transition-colors" href="#">Careers</a>
+</div>
+</div>
+</div>
+<div class="mt-32 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant opacity-60">
+<p class="font-body text-body-md">© 2024 AURELIA CREATIVE. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-8">
+<span class="">EST 2012</span>
+<span class="">GLOBAL OPS</span>
+</div>
+</div>
+</footer>
+<script>
+
+        // Add magnetic effect to specific elements if desired
+        const projects = document.querySelectorAll('.reveal-on-hover');
+        projects.forEach(project => {
+            project.addEventListener('mousemove', (e) => {
+                const rect = project.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                // Subtle image tilt effect
+                const img = project.querySelector('img');
+                if(img) {
+                    const moveX = (x - rect.width / 2) / 20;
+                    const moveY = (y - rect.height / 2) / 20;
+                    img.style.transform = `scale(1.05) translate(${moveX}px, ${moveY}px)`;
+                }
+            });
+            project.addEventListener('mouseleave', () => {
+                const img = project.querySelector('img');
+                if(img) img.style.transform = `scale(1) translate(0, 0)`;
+            });
+        });
+    </script>
+
+
+    <script src="cursor.js"></script>
+</body></html>

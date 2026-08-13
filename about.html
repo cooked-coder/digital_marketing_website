@@ -1,0 +1,306 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AURELIA | PROVOKING THE FUTURE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;700&amp;family=Geist+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary": "#ff7819",
+                        "on-primary": "#313030",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ff7819",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed": "#240a00",
+                        "on-tertiary": "#2e1000",
+                        "on-primary-container": "#7e7c7c",
+                        "surface-container-highest": "#333535",
+                        "tertiary-fixed": "#ff8e3d",
+                        "inverse-primary": "#5f5e5e",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-secondary": "#313030",
+                        "surface": "#121414",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "on-surface": "#e2e2e2",
+                        "surface-container-lowest": "#0c0f0f",
+                        "secondary": "#c8c6c5",
+                        "outline": "#8e9192",
+                        "on-tertiary-container": "#ff7819",
+                        "on-tertiary-fixed-variant": "#4d1a00",
+                        "tertiary-container": "#1e0b00",
+                        "on-surface-variant": "#c4c7c7",
+                        "on-error-container": "#ffdad6",
+                        "inverse-on-surface": "#2f3131",
+                        "surface-bright": "#37393a",
+                        "on-primary-fixed": "#1c1b1b",
+                        "surface-container-low": "#1a1c1c",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "surface-container-high": "#282a2b",
+                        "surface-tint": "#c8c6c5",
+                        "error": "#ffb4ab",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "on-background": "#e2e2e2",
+                        "inverse-surface": "#e2e2e2",
+                        "surface-variant": "#333535",
+                        "primary": "#c8c6c5",
+                        "surface-dim": "#121414",
+                        "secondary-container": "#474746",
+                        "primary-fixed": "#e5e2e1",
+                        "on-primary-fixed-variant": "#474646",
+                        "background": "#121414",
+                        "surface-container": "#1e2020",
+                        "primary-container": "#111111",
+                        "on-secondary-container": "#b7b5b4",
+                        "outline-variant": "#444748"
+                    },
+                    fontFamily: {
+                        "headline": ["Bebas Neue"],
+                        "display": ["Bebas Neue"],
+                        "body": ["Inter"],
+                        "label-mono": ["Geist Mono", "monospace"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>.grain-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBaiFTiDZwBLpg45rN06dClbH8Wi-xzZG3kb-iveGMqhwdzl8rX0Rdszx8_WnXslQ2FRDYv03anLDNhPTgS4gYowTqVWzOQ8K3fzHy4l6CpmLLUw8bl5o9rP1gy4VNdrh0mekN7-o_92SfIa-nuvzFL8kCXkM6HJZy80hod-BuLMnU9pttqUO83zuIkDoV0ikCiwlWINqQ6KsW01AYjH-Se1cVB6Or3Kwe5fitON8vogJZMcrMQG2abrA);
+    filter: contrast(150%) brightness(1000%);
+    opacity: 0.05;
+    pointer-events: none
+    }
+.text-stroke {
+    -webkit-text-stroke: 1px #ff7819;
+    color: transparent
+    }
+::-webkit-scrollbar {
+    width: 4px
+    }
+::-webkit-scrollbar-track {
+    background: #121414
+    }
+::-webkit-scrollbar-thumb {
+    background: #ff7819
+    }</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-tertiary selection:text-on-tertiary overflow-x-hidden">
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#121414] border-b border-[#444748] px-6 md:px-16 py-3 flex justify-between items-center" style="margin: 0 auto; left: 0; right: 0; max-width: 1600px;">
+    <div class="text-2xl md:text-3xl text-[#e2e2e2] uppercase antialiased" style="font-family: 'Bebas Neue', sans-serif; line-height: 1.1; padding-bottom: 4px; padding-top: 4px; letter-spacing: 1px;">AURELIA</div>
+    <div class="hidden md:flex gap-8 lg:gap-12 items-center absolute left-1/2 -translate-x-1/2">
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="index.html">Home</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="services.html">Services</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="portfolio.html">Portfolio</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="about.html">About Us</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="contact.html">Contact</a>
+    </div>
+    <button class="bg-[#ff7819] text-[#121414] font-bold text-[10px] px-8 py-2 transition-transform hover:scale-105 active:scale-95 uppercase tracking-widest antialiased" style="font-family: 'Geist', sans-serif;">
+        START A PROJECT
+    </button>
+</nav>
+<main class="relative">
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col pt-32 px-8 md:px-16 pb-20 relative overflow-hidden justify-center items-center">
+<div class="absolute inset-0 grain-overlay z-10"></div>
+<div class="absolute top-20 right-0 w-1/2 h-screen bg-tertiary/5 blur-[120px] rounded-full"></div>
+<div class="relative z-20 text-center">
+<div class="font-label-mono text-tertiary uppercase tracking-[0.4em] mb-4 text-xs">AURELIA CREATIVE / 2024 EDITION</div>
+<h1 class="text-[15vw] md:text-[180px] leading-[0.85] font-headline uppercase tracking-tighter text-center">
+                    PROVOKING<br>
+<span class="text-stroke">THE FUTURE</span>
+</h1>
+<div class="mt-12 flex flex-col md:flex-row gap-8 border-t border-outline-variant/30 pt-8 items-center justify-center">
+<p class="max-w-xl text-body-lg text-on-surface-variant leading-relaxed mx-auto text-center">
+                        We are a precision-engineered creative laboratory. Aurelia doesn't just design; we architect digital dominance through a synthesis of brutalist aesthetics and clinical technical execution.
+                    </p>
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-tertiary text-5xl">south</span>
+<span class="font-label-mono text-xs uppercase tracking-widest">Scroll to descend</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Philosophy Section: THE MANIFESTO -->
+<section class="py-40 px-8 md:px-16 bg-surface-container-lowest">
+<div class="max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<div class="lg:col-span-4">
+<h2 class="text-headline-lg font-headline sticky top-32">THE<br>MANIFESTO</h2>
+</div>
+<div class="lg:col-span-8 flex flex-col gap-24">
+<div class="group border-b border-outline-variant pb-12">
+<div class="font-label-mono text-tertiary mb-4">01</div>
+<h3 class="text-6xl md:text-8xl font-headline mb-6 group-hover:pl-8 transition-all duration-500 uppercase">CLINICAL PRECISION</h3>
+<p class="text-on-surface-variant text-body-lg max-w-2xl">Every pixel is an interrogation. We eliminate the unnecessary until only the essential remains. Design is not about what you add, but what you have the courage to leave out.</p>
+</div>
+<div class="group border-b border-outline-variant pb-12">
+<div class="font-label-mono text-tertiary mb-4">02</div>
+<h3 class="text-6xl md:text-8xl font-headline mb-6 group-hover:pl-8 transition-all duration-500 uppercase">RELENTLESS INNOVATION</h3>
+<p class="text-on-surface-variant text-body-lg max-w-2xl">Stagnation is the enemy of the future. We live on the bleeding edge of the digital landscape, weaponizing emerging technologies to create experiences that defy convention.</p>
+</div>
+<div class="group border-b border-outline-variant pb-12">
+<div class="font-label-mono text-tertiary mb-4">03</div>
+<h3 class="text-6xl md:text-8xl font-headline mb-6 group-hover:pl-8 transition-all duration-500 uppercase">BRUTAL CREATIVITY</h3>
+<p class="text-on-surface-variant text-body-lg max-w-2xl">We embrace the raw, the unfiltered, and the provocative. Our work is designed to evoke a visceral reaction, cutting through the noise of a saturated world.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Story Section: BORN IN THE VOID -->
+<section class="py-40 px-8 md:px-16 overflow-hidden"><div class="max-w-[1440px] mx-auto"><div class="mb-32 relative"><h2 class="text-[15vw] md:text-[180px] font-headline uppercase leading-[0.8] tracking-tighter">BORN IN<br><span class="text-stroke">THE VOID</span></h2><div class="absolute top-0 right-0 hidden lg:block font-label-mono text-[10px] text-tertiary/40 uppercase tracking-[0.5em] [writing-mode:vertical-lr]">SYSTEM_STATUS: OPERATIONAL // NODE_ID: 0X-AURELIA</div></div><div class="grid grid-cols-1 lg:grid-cols-12 gap-24"><!-- Chapter 01: The Genesis --><div class="lg:col-span-4 flex flex-col gap-12"><div class="flex flex-col gap-8"><div class="text-8xl md:text-9xl font-headline text-stroke leading-none">01</div><div class="pt-4"><div class="font-label-mono text-tertiary mb-4 flex items-center gap-4"><span class="h-px w-8 bg-tertiary"></span>CHAPTER I / THE GENESIS</div><h3 class="text-5xl md:text-7xl font-headline mb-6 uppercase">THE REJECTION</h3><p class="text-on-surface-variant text-body-md leading-relaxed mb-6">Aurelia began as a violent rejection of the sanitized, corporate web. We emerged from the shadows of underground server rooms, fueled by a desire to restore friction, weight, and visceral impact to digital experiences. Our first protocols were written in the dark, defining a new language of digital brutalism.</p><div class="border-l border-tertiary/30 pl-4 py-2"><span class="font-label-mono text-[10px] text-tertiary uppercase block mb-1">COORD_REF: 52.5200° N, 13.4050° E</span><span class="font-label-mono text-[10px] text-on-surface-variant uppercase">INITIAL_COMMIT: 01.01.2018</span></div></div></div><div class="relative group mt-8"><div class="absolute -inset-4 border border-tertiary/20 group-hover:-inset-6 transition-all duration-500"></div><img alt="Brutalist architecture" class="w-full grayscale hover:grayscale-0 transition-all duration-700 aspect-[16/9] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZrJd-OQinX0vg_SZXgIsZ_qLt1Vvr8DGRK38WCKqPewNo8TI5k08q4yG3SwASV7nx48YCsA0omACgeoQPMuX7trzRYfHVy53Lb70khTHpBVaKNFZL3oF_EbFIVnu-ARk37TVxbbuTEz5sI-5fEpXz5vqiX8LNC4SAZeDTTmnATJzJ6w75tmyuVP2S5TA8V5D0mJFwrY2Is2pj709k1CuZVb3KZjl8SK5vWEMyPl9EsITShz3Ca3mSDw"><div class="absolute top-0 left-0 p-4 bg-tertiary text-on-tertiary font-label-mono text-xs uppercase">Est. 2018</div></div></div><!-- Chapter 02: The Evolution --><div class="lg:col-span-4 flex flex-col gap-12 lg:mt-32"><div class="relative group"><div class="absolute -inset-4 border border-tertiary/20 group-hover:-inset-6 transition-all duration-500"></div><img alt="Technical core monitor" class="w-full grayscale hover:grayscale-0 transition-all duration-700 aspect-[4/5] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbz_4XCbKBYZtbuFAt66V-y4nYTuwSZE1D0Sydn_iTGVpOOibsjUkTCjCQcg7LD2qqKPv1fRz-ngSVEgVBAzcgmVu6npgPdOQYOcWjR7gnY55xk4gz_9TfpSh_I2SjJ4HKbveOfrrgi9BzjBK1I7TorID5HgVZMsnuYzzFeDY8RJLdCYp5aHyYcHjBS3TNRjRLTEEYQU-mkWvqxbBhT7XzAaiaO7uevKm6jYnKzeC1NS01gH7XIuFimw"><div class="absolute bottom-0 right-0 p-4 bg-surface-container-highest text-tertiary font-label-mono text-xs uppercase border border-tertiary/20">TECH_STACK: VOID_CORE</div></div><div class="flex flex-col gap-8"><div class="text-8xl md:text-9xl font-headline text-stroke leading-none">02</div><div class="pt-4"><div class="font-label-mono text-tertiary mb-4 flex items-center gap-4"><span class="h-px w-8 bg-tertiary"></span>CHAPTER II / THE EVOLUTION</div><h3 class="text-5xl md:text-7xl font-headline mb-6 uppercase">THE ASCENT</h3><p class="text-on-surface-variant text-body-md leading-relaxed mb-6">Growth was never about headcount; it was about the complexity of the systems we dared to architect. We transitioned from experimental art installations to building the core digital infrastructure for global disruptors. Our evolution was marked by the refinement of our clinical methodology—where every pixel is a calculated strike.</p><div class="flex gap-4"><div class="bg-tertiary/10 p-3 border border-tertiary/20 flex-1"><span class="font-label-mono text-[10px] text-tertiary block">UPTIME</span><span class="font-headline text-2xl">99.99%</span></div><div class="bg-tertiary/10 p-3 border border-tertiary/20 flex-1"><span class="font-label-mono text-[10px] text-tertiary block">LATENCY</span><span class="font-headline text-2xl">0.04MS</span></div></div></div></div></div><!-- Chapter 03: The Dominance --><div class="lg:col-span-4 flex flex-col gap-12 lg:mt-64"><div class="flex flex-col gap-8"><div class="text-8xl md:text-9xl font-headline text-stroke leading-none">03</div><div class="pt-4"><div class="font-label-mono text-tertiary mb-4 flex items-center gap-4"><span class="h-px w-8 bg-tertiary"></span>CHAPTER III / THE DOMINANCE</div><h3 class="text-5xl md:text-7xl font-headline mb-6 uppercase">THE FUTURE</h3><p class="text-on-surface-variant text-body-md leading-relaxed mb-8">Today, Aurelia stands as the vanguard of the digital avant-garde. We don't just follow trends; we terminate them. Our current operations focus on the synthesis of AI-driven logic and brutalist aesthetics, creating interfaces that don't just function—they command. The void is no longer where we started; it is what we control.</p><div class="space-y-2"><div class="flex justify-between items-center border-b border-outline-variant/30 pb-2"><span class="font-label-mono text-[10px] uppercase">System Integrity</span><span class="font-label-mono text-[10px] text-tertiary">OPTIMAL</span></div><div class="flex justify-between items-center border-b border-outline-variant/30 pb-2"><span class="font-label-mono text-[10px] uppercase">Neural Link</span><span class="font-label-mono text-[10px] text-tertiary">ACTIVE</span></div><div class="flex justify-between items-center border-b border-outline-variant/30 pb-2"><span class="font-label-mono text-[10px] uppercase">Protocol</span><span class="font-label-mono text-[10px] text-tertiary">VOID-001</span></div></div></div></div><div class="mt-auto pt-12"><div class="p-8 border border-tertiary/20 bg-tertiary/5 backdrop-blur-sm"><span class="material-symbols-outlined text-tertiary mb-4">terminal</span><p class="font-label-mono text-[10px] leading-relaxed text-on-surface-variant">EXECUTING_DOMINANCE_PROTOCOL...<br>SCANNING_MARKET_INEFFICIENCIES...<br>ARCHITECTING_FUTURE_STATE...<br><span class="text-tertiary">READY_FOR_DEPLOYMENT</span></p></div></div></div></div></div></section>
+<!-- Team Section: THE ARCHITECTS -->
+<section class="py-40 px-8 md:px-16 bg-surface-container-low">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex justify-between items-end mb-24 border-b border-outline-variant pb-8">
+<h2 class="text-headline-lg font-headline uppercase">THE ARCHITECTS</h2>
+<span class="font-label-mono text-xs text-on-surface-variant uppercase">Commanding the Vision</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Member 1 -->
+<div class="group relative aspect-[3/4] overflow-hidden bg-black">
+<img class="w-full h-full object-cover grayscale brightness-75 group-hover:scale-105 group-hover:brightness-100 transition-all duration-700" data-alt="A high-contrast, black and white editorial portrait of a creative director with sharp, intense eyes and a serious expression. The lighting is dramatic, high-key, highlighting one side of the face while the other falls into deep shadow. The background is a clean, minimal dark grey. The style is reminiscent of high-end fashion photography with a focus on raw texture and powerful presence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGvh0JvrpGCPmPPjakaBIuFKWjZFqEaMtGuT-GWh5VKmLjqrlco6WYWrZ6JkhLuyG7L9TMCWW1GMcaTa4b2YZ_e3EMJdpQ19WzZLkJ9Kjl2UNrldBD6z_YMDOWIytQoa24AzX22W8cA1upjQ5BhmPbNwVXRyDT7TAuQ8l5MNvtupOQoClgUXRHLkBSGOh4O2OiUQDUO1AE3FzpSEiO0Mzwuoph4c-TCeUt541KGdLwtUPKtcVUG7UnDA">
+<div class="absolute inset-0 bg-tertiary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 mix-blend-overlay"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full translate-y-8 group-hover:translate-y-0 transition-all duration-500">
+<h4 class="font-headline text-4xl text-white">ELIAS VANCE</h4>
+<p class="font-label-mono text-tertiary text-xs uppercase tracking-widest mt-2">Executive Creative Director</p>
+</div>
+</div>
+<!-- Member 2 -->
+<div class="group relative aspect-[3/4] overflow-hidden bg-black">
+<img class="w-full h-full object-cover grayscale brightness-75 group-hover:scale-105 group-hover:brightness-100 transition-all duration-700" data-alt="A close-up black and white portrait of a lead technologist with a modern, technical aesthetic. The lighting creates a sharp rim light around the silhouette, suggesting a high-tech environment. The expression is one of focus and intelligence. The image is crisp with high detail, maintaining the agency's brutalist and sophisticated editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZs_hksV9dslDSCoJ95NOoE-moKN5IuhCD9HowMWM3PTZQrKJHyIKAy-qkakvwvI6-IjvPyqxGOJVnfmCNHSGXn5npWhomlF5Yr39xoAKjKUqNMIHFBPws6YKM8KxrRSijGa9QFXLHUFJpzh-GyONbHFLvKWFumfeOyilcQPXW6uj-T0aveRRsA2KEXddsA29Ce79dcDpU3JBh3cW5q7lcioHCJwZKEyG_q377o0Srh7leiUX8D9kk7w">
+<div class="absolute inset-0 bg-tertiary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 mix-blend-overlay"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full translate-y-8 group-hover:translate-y-0 transition-all duration-500">
+<h4 class="font-headline text-4xl text-white">SARA JADE</h4>
+<p class="font-label-mono text-tertiary text-xs uppercase tracking-widest mt-2">Technical Lead</p>
+</div>
+</div>
+<!-- Member 3 -->
+<div class="group relative aspect-[3/4] overflow-hidden bg-black">
+<img class="w-full h-full object-cover grayscale brightness-75 group-hover:scale-105 group-hover:brightness-100 transition-all duration-700" data-alt="A moody black and white editorial portrait of a strategy director in a minimalist studio. She is dressed in a structured, architectural garment that echoes the agency's brutalist aesthetic. The lighting is soft but directional, creating a sense of sophisticated intellect and professional authority. The composition is off-center, adhering to the brand's asymmetric design philosophy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuZqktHD9cNAa8LeSI4ZjjY8waFL1GgdjjdcBjQF0rszFrKYvfX7FRF3IOTELJR75TDueVo7x_fBYJsU5zWHxACJDHdlHhSRa5PKmwN7K5IGNK3Okf8nhgqX9pgbLu3HTjDfxdxWs_JMaV5eCJHJ-mRjjXJr91X0fu6g_8_1Ix_b2oKahSjJo-7ZNxoY8RJcRtOpZM04IkSg56r3R84QbP9MLMe_2k_Ar2eQp8FpCSOXcwN8D0xVo8ag">
+<div class="absolute inset-0 bg-tertiary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 mix-blend-overlay"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full translate-y-8 group-hover:translate-y-0 transition-all duration-500">
+<h4 class="font-headline text-4xl text-white">MARCUS KAI</h4>
+<p class="font-label-mono text-tertiary text-xs uppercase tracking-widest mt-2">Strategy Lead</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Values Grid: Core Values -->
+<section class="py-40 px-8 md:px-16 border-t border-outline-variant">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-2">
+<div class="p-12 border-b md:border-b-0 md:border-r border-outline-variant flex flex-col justify-between min-h-[400px]">
+<div>
+<div class="font-label-mono text-tertiary mb-4 uppercase">CORE VALUE 01</div>
+<h3 class="text-5xl font-headline mb-6 uppercase">RADICAL HONESTY</h3>
+</div>
+<p class="text-on-surface-variant text-body-md max-w-sm">We provide blunt, direct feedback. No fluff, no marketing speak—just the hard truths required to move the work forward and achieve perfection.</p>
+</div>
+<div class="p-12 border-b border-outline-variant flex flex-col justify-between min-h-[400px]">
+<div>
+<div class="font-label-mono text-tertiary mb-4 uppercase">CORE VALUE 02</div>
+<h3 class="text-5xl font-headline mb-6 uppercase">SYSTEMIC THINKING</h3>
+</div>
+<p class="text-on-surface-variant text-body-md max-w-sm">We don't build pages; we build ecosystems. Every element must serve the whole, functioning as a cog in a high-performance digital machine.</p>
+</div>
+<div class="p-12 md:border-r border-outline-variant flex flex-col justify-between min-h-[400px]">
+<div>
+<div class="font-label-mono text-tertiary mb-4 uppercase">CORE VALUE 03</div>
+<h3 class="text-5xl font-headline mb-6 uppercase">TECHNICAL MASTERY</h3>
+</div>
+<p class="text-on-surface-variant text-body-md max-w-sm">Our creativity is backed by iron-clad technical proficiency. We speak in code as fluently as we speak in color, ensuring seamless execution of every concept.</p>
+</div>
+<div class="p-12 flex flex-col justify-between min-h-[400px]">
+<div>
+<div class="font-label-mono text-tertiary mb-4 uppercase">CORE VALUE 04</div>
+<h3 class="text-5xl font-headline mb-6 uppercase">UNYIELDING QUALITY</h3>
+</div>
+<p class="text-on-surface-variant text-body-md max-w-sm">Good is the enemy of great. We push every project until it hurts, because that's where the most impactful work is born.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-60 px-8 md:px-16 text-center relative overflow-hidden"><div class="absolute inset-0 z-0">
+<video autoplay="" class="w-full h-full object-cover opacity-40 grayscale" loop="" muted="" playsinline="">
+<source src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwh4p_ZMN9uohqpgmopvYxxJ3q_ne7x-ulIiRHaXyuAkQpeMxTHMLCAe2OM7WGdBwgJjvjld_yQRBIhyjtFT-q3wvvHfmqUytjhsErVFKPBJNTU1FDH16J9yaFFVWomQNrOkcJAvqvOWgHT5ljwcsUQumSv2iqXe6zRq7USJtpMqbA6XO6q_zkliU15gYj5xUhJZ1GEBdT9KAw_Aq4g_El3w6y9GsJsUGKs2ykwwmIWKdK9U4LjPLXP5Bx37Gl4ZvOSP4" type="video/mp4">
+</video>
+<div class="absolute inset-0 bg-background/60 mix-blend-multiply"></div>
+</div>
+<div class="relative z-10">
+<h2 class="text-7xl md:text-[140px] font-headline uppercase leading-none tracking-tighter mb-12">
+                    READY TO<br><span class="text-tertiary">DISRUPT?</span>
+</h2>
+<button onclick="window.location.href='contact.html'" class="bg-tertiary text-on-tertiary font-headline text-3xl px-12 py-4 tracking-tighter hover:bg-white hover:text-black transition-all duration-300 uppercase">
+                    START A PROJECT
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant">
+<div class="w-full px-16 py-20 flex flex-col md:flex-row justify-between items-start gap-12 max-w-[1440px] mx-auto">
+<div>
+<div class="font-headline text-6xl text-tertiary mb-4 uppercase">AURELIA</div>
+<p class="font-label-mono text-xs text-on-surface-variant max-w-xs uppercase leading-loose">
+                    CREATIVE AGENCY FOR THE DIGITAL AVANT-GARDE. BORN IN THE VOID, BUILT FOR THE FUTURE.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+<div class="flex flex-col gap-4">
+<span class="font-label-mono text-tertiary text-xs uppercase font-bold">Social</span>
+<a class="font-label-mono text-xs text-on-surface-variant hover:text-on-surface transition-colors uppercase" href="#">Instagram</a>
+<a class="font-label-mono text-xs text-on-surface-variant hover:text-on-surface transition-colors uppercase" href="#">LinkedIn</a>
+<a class="font-label-mono text-xs text-on-surface-variant hover:text-on-surface transition-colors uppercase" href="#">Behance</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-mono text-tertiary text-xs uppercase font-bold">Legal</span>
+<a class="font-label-mono text-xs text-on-surface-variant hover:text-on-surface transition-colors uppercase" href="#">Privacy Policy</a>
+<a class="font-label-mono text-xs text-on-surface-variant hover:text-on-surface transition-colors uppercase" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+<div class="px-16 pb-8 flex flex-col md:flex-row justify-between items-center gap-4 border-t border-outline-variant/10 pt-8 max-w-[1440px] mx-auto">
+<span class="font-label-mono text-xs text-on-surface-variant uppercase">© 2024 AURELIA CREATIVE AGENCY. ALL RIGHTS RESERVED.</span>
+<span class="font-label-mono text-xs text-on-surface-variant uppercase">EST. 2018 / VOID-001</span>
+</div>
+</footer>
+<script>
+        // Micro-interactions and parallax scroll effect
+        window.addEventListener('scroll', () => {
+            const scrollPos = window.scrollY;
+            const heroText = document.querySelector('h1');
+            if(heroText) {
+                heroText.style.transform = `translateY(${scrollPos * 0.2}px)`;
+            }
+        });
+
+        // Hover reveal effect for team portraits
+        const members = document.querySelectorAll('.group');
+        members.forEach(member => {
+            member.addEventListener('mouseenter', () => {
+                // Potential JS logic for refined animations
+            });
+        });
+    </script>
+
+
+    <script src="cursor.js"></script>
+</body></html>

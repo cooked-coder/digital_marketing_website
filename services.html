@@ -1,0 +1,307 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Services | AURELIA CREATIVE</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;700&amp;family=Geist+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#37393a",
+                        "error": "#ffb4ab",
+                        "inverse-surface": "#e2e2e2",
+                        "on-background": "#e2e2e2",
+                        "secondary": "#c8c6c5",
+                        "surface-container-high": "#282a2b",
+                        "surface-dim": "#121414",
+                        "surface-tint": "#c8c6c5",
+                        "surface-container-lowest": "#0c0f0f",
+                        "tertiary": "#ff7819",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-tertiary-fixed": "#240a00",
+                        "primary": "#c8c6c5",
+                        "surface-container-highest": "#333535",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "surface-variant": "#333535",
+                        "error-container": "#93000a",
+                        "surface-container-low": "#1a1c1c",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-surface-variant": "#c4c7c7",
+                        "on-secondary-fixed-variant": "#474746",
+                        "outline-variant": "#444748",
+                        "primary-container": "#111111",
+                        "on-secondary-container": "#b7b5b4",
+                        "background": "#121414",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-tertiary-fixed-variant": "#4d1a00",
+                        "surface": "#121414",
+                        "on-primary": "#313030",
+                        "on-error": "#690005",
+                        "tertiary-fixed": "#ff8e3d",
+                        "on-tertiary-container": "#ff7819",
+                        "tertiary-container": "#1e0b00",
+                        "tertiary-fixed-dim": "#ff7819",
+                        "primary-fixed": "#e5e2e1",
+                        "on-surface": "#e2e2e2",
+                        "inverse-on-surface": "#2f3131",
+                        "inverse-primary": "#5f5e5e",
+                        "on-primary-fixed": "#1c1b1b",
+                        "secondary-container": "#474746",
+                        "outline": "#8e9192",
+                        "on-secondary": "#313030",
+                        "surface-container": "#1e2020",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary": "#2e1000",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "on-primary-container": "#7e7c7c"
+                    },
+                    fontFamily: {
+                        headline: ["Bebas Neue"],
+                        display: ["Bebas Neue"],
+                        body: ["Inter"],
+                        label: ["Geist Mono"]
+                    },
+                    spacing: {
+                        'gutter': '24px',
+                        'margin-desktop': '64px',
+                        'section-gap': '160px'
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #121414; cursor: none; }
+        .text-outline { -webkit-text-stroke: 1px #e2e2e2; color: transparent; }
+        .marquee-container { overflow: hidden; white-space: nowrap; }
+        .marquee-content { display: inline-block; animation: marquee 30s linear infinite; }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .service-card:hover .service-image { filter: grayscale(0%); transform: scale(1.05); }
+        .service-image { filter: grayscale(100%); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+    </style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#161616] font-body text-on-surface selection:bg-tertiary selection:text-on-tertiary overflow-x-hidden">
+<!-- TopNavBar Navigation Shell -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#121414] border-b border-[#444748] px-6 md:px-16 py-3 flex justify-between items-center" style="margin: 0 auto; left: 0; right: 0; max-width: 1600px;">
+    <div class="text-2xl md:text-3xl text-[#e2e2e2] uppercase antialiased" style="font-family: 'Bebas Neue', sans-serif; line-height: 1.1; padding-bottom: 4px; padding-top: 4px; letter-spacing: 1px;">AURELIA</div>
+    <div class="hidden md:flex gap-8 lg:gap-12 items-center absolute left-1/2 -translate-x-1/2">
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="index.html">Home</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="services.html">Services</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="portfolio.html">Portfolio</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="about.html">About Us</a>
+        <a class="nav-link text-[#c4c7c7] text-xs uppercase tracking-widest hover:text-[#ff7819] transition-colors duration-300 antialiased" style="font-family: 'Geist', sans-serif;" href="contact.html">Contact</a>
+    </div>
+    <button class="bg-[#ff7819] text-[#121414] font-bold text-[10px] px-8 py-2 transition-transform hover:scale-105 active:scale-95 uppercase tracking-widest antialiased" style="font-family: 'Geist', sans-serif;">
+        START A PROJECT
+    </button>
+</nav>
+<!-- Continuity Asset: Background Scene -->
+<div class="fixed inset-0 pointer-events-none z-[-1] opacity-30">
+</div>
+<!-- Hero Section -->
+<header class="relative min-h-[90vh] flex flex-col justify-center px-margin-desktop pt-32 overflow-hidden items-center text-center" style="background-image: linear-gradient(rgba(18, 20, 20, 0.8), rgba(18, 20, 20, 0.4)), url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDcgcRMCbHmUqwXPLsmzuGxvvTl9U_B_w630pB54xmgoaG36MaTFon0oOWoqatvyRERSVfFUNDq6F_V2Q43E-85729Vo4KDR77mNkB4prLDT-TM-SpUSyMfMPtgnLk-tOxoX3xYSIamg6rFXFPDAK3RPzAolBvporywwYPBnmwKwM5toLWuxfYZUKPLItRajM4siZuB_gFYl92EAzaMA9jAYyVFmoGwbQcP72y2UHVwA0TBst4U-MDzlQ&quot;); background-size: cover; background-position: center center; background-repeat: no-repeat;">
+<div class="z-10 max-w-7xl">
+<h1 class="font-headline text-[12vw] leading-[0.85] uppercase tracking-tighter mb-4">CORE <span class="text-outline text-transparent [text-stroke:1px_#ff7819] [-webkit-text-stroke:1px_#ff7819]">CAPABILITIES</span></h1>
+<div class="flex flex-col items-center gap-8 mt-12">
+<p class="text-body-lg text-on-surface-variant max-w-2xl border-l-4 border-tertiary pl-8 py-2 text-left">
+                        WE ARE A PERFORMANCE-DRIVEN CREATIVE POWERHOUSE. WE BLEND AGGRESSIVE DATA-STRATEGY WITH UNCOMPROMISING AESTHETICS TO BUILD BRANDS THAT DON'T JUST EXIST, BUT DOMINATE THEIR LANDSCAPE.
+                    </p>
+<div class="font-label text-tertiary uppercase tracking-[0.2em] animate-pulse mt-12">SCROLL TO DISCOVER ↓</div>
+</div>
+</div>
+<!-- Overlapping Hero Image -->
+</header>
+<!-- Marquee Logic (Atmospheric) -->
+<div class="bg-tertiary py-8 mt-section-gap marquee-container overflow-hidden">
+<div class="marquee-content font-headline text-7xl text-on-tertiary uppercase flex space-x-12">
+<span class="">PERFORMANCE MARKETING + BRAND IDENTITY + UI/UX DESIGN + CONTENT STRATEGY + SEO DOMINATION + </span>
+<span class="">PERFORMANCE MARKETING + BRAND IDENTITY + UI/UX DESIGN + CONTENT STRATEGY + SEO DOMINATION + </span>
+</div>
+</div>
+<!-- Service Grid (Editorial Asymmetry) -->
+<section class="px-margin-desktop py-section-gap space-y-[200px] bg-[#161616]"><!-- Growth & Performance Group -->
+<div class="grid grid-cols-12 gap-gutter border-t border-outline-variant pt-12">
+    <div class="col-span-12 md:col-span-4">
+        <div class="font-label text-tertiary text-sm tracking-widest mb-4 uppercase">01 / GROWTH &amp; PERFORMANCE</div>
+        <h2 class="font-headline text-7xl leading-none mb-8">DOMINATE <br>THE FEED</h2>
+    </div>
+    <div class="col-span-12 md:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div class="group border-l border-outline-variant pl-8 py-4 hover:bg-surface-container-low transition-colors">
+            <h3 class="font-headline text-4xl mb-2 group-hover:text-tertiary transition-colors">SEO</h3>
+            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tight">Algorithmic dominance. We don't just rank; we own the first page through technical precision and authority building.</p>
+        </div>
+        <div class="group border-l border-outline-variant pl-8 py-4 hover:bg-surface-container-low transition-colors">
+            <h3 class="font-headline text-4xl mb-2 group-hover:text-tertiary transition-colors">GOOGLE ADS</h3>
+            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tight">High-intent capture. Aggressive bidding strategies paired with surgical keyword targeting for maximum ROI.</p>
+        </div>
+        <div class="group border-l border-outline-variant pl-8 py-4 hover:bg-surface-container-low transition-colors">
+            <h3 class="font-headline text-4xl mb-2 group-hover:text-tertiary transition-colors">META ADS</h3>
+            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tight">Disruptive creative meets machine-learning audience modeling. We turn scrolls into sales at scale.</p>
+        </div>
+        <div class="group border-l border-outline-variant pl-8 py-4 hover:bg-surface-container-low transition-colors">
+            <h3 class="font-headline text-4xl mb-2 group-hover:text-tertiary transition-colors">SOCIAL MEDIA</h3>
+            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tight">Cultural relevance as a service. We build communities that act as brand evangelists and content engines.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Design & Development Group -->
+<div class="grid grid-cols-12 gap-gutter border-t border-outline-variant pt-12">
+    <div class="col-span-12 md:col-span-4">
+        <div class="font-label text-tertiary text-sm tracking-widest mb-4 uppercase">02 / DESIGN &amp; DEV</div>
+        <h2 class="font-headline text-7xl leading-none mb-8">DIGITAL <br>ARCHITECTURE</h2>
+    </div>
+    <div class="col-span-12 md:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div class="group border-l border-outline-variant pl-8 py-4 hover:bg-surface-container-low transition-colors">
+            <h3 class="font-headline text-4xl mb-2 group-hover:text-tertiary transition-colors">WEBSITE DEVELOPMENT</h3>
+            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tight">Brutalist aesthetics powered by clean, high-performance code. We build digital flagships that never crash.</p>
+        </div>
+        <div class="group border-l border-outline-variant pl-8 py-4 hover:bg-surface-container-low transition-colors">
+            <h3 class="font-headline text-4xl mb-2 group-hover:text-tertiary transition-colors">LANDING PAGES</h3>
+            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tight">Conversion-first engineering. Every pixel is optimized to guide the user toward a single, high-value action.</p>
+        </div>
+        <div class="group border-l border-outline-variant pl-8 py-4 hover:bg-surface-container-low transition-colors">
+            <h3 class="font-headline text-4xl mb-2 group-hover:text-tertiary transition-colors">BRANDING</h3>
+            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tight">Visual and verbal foundations for the next generation of market leaders. Architectural, bold, and timeless.</p>
+        </div>
+        <div class="group border-l border-outline-variant pl-8 py-4 hover:bg-surface-container-low transition-colors">
+            <h3 class="font-headline text-4xl mb-2 group-hover:text-tertiary transition-colors">EMAIL MARKETING</h3>
+            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tight">The ultimate retention engine. High-voltage design meets automated flows that print revenue while you sleep.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Strategy & Intelligence Group -->
+<div class="grid grid-cols-12 gap-gutter border-t border-outline-variant pt-12">
+    <div class="col-span-12 md:col-span-4">
+        <div class="font-label text-tertiary text-sm tracking-widest mb-4 uppercase">03 / STRATEGY &amp; AI</div>
+        <h2 class="font-headline text-7xl leading-none mb-8">FUTURE <br>PROOFING</h2>
+    </div>
+    <div class="col-span-12 md:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div class="group border-l border-outline-variant pl-8 py-4 hover:bg-surface-container-low transition-colors">
+            <h3 class="font-headline text-4xl mb-2 group-hover:text-tertiary transition-colors">AI AUTOMATION</h3>
+            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tight">Eliminate friction. We deploy custom AI agents and workflows to automate your operations and scale output.</p>
+        </div>
+        <div class="group border-l border-outline-variant pl-8 py-4 hover:bg-surface-container-low transition-colors">
+            <h3 class="font-headline text-4xl mb-2 group-hover:text-tertiary transition-colors">ANALYTICS DASHBOARD</h3>
+            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tight">Total visibility. Custom-built data visualizations that turn complex metrics into actionable business intelligence.</p>
+        </div>
+    </div>
+</div></section>
+<!-- Process Section (Vertical Timeline) -->
+<section class="bg-surface-container-lowest px-margin-desktop py-section-gap relative">
+<div class="absolute left-0 top-0 w-full h-1 bg-tertiary"></div>
+<div class="grid grid-cols-12 gap-gutter mb-24">
+<div class="col-span-12 md:col-span-4">
+<h2 class="font-headline text-8xl leading-none">THE <br>METHOD</h2>
+</div>
+<div class="col-span-12 md:col-span-8">
+<p class="text-body-lg text-on-surface-variant max-w-2xl pt-4">Our approach is clinical, transparent, and relentless. We follow a strict five-phase pipeline designed to eliminate variables and maximize impact.</p>
+</div>
+</div>
+<div class="space-y-12">
+<!-- Step 01 -->
+<div class="group flex flex-col md:flex-row items-start md:items-center gap-8 py-12 border-b border-outline-variant hover:bg-surface-container-low transition-colors px-4">
+<div class="font-headline text-8xl text-outline group-hover:text-tertiary transition-all duration-500 w-32">01</div>
+<div class="flex-1">
+<h3 class="font-headline text-4xl mb-2">DISCOVERY &amp; AUDIT</h3>
+<p class="text-on-surface-variant max-w-xl">Deep-dive into your current performance metrics, competitor landscape, and brand equity to find the leaks and the leverage points.</p>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-4xl opacity-0 group-hover:opacity-100 transition-opacity">radar</span>
+</div>
+</div>
+<!-- Step 02 -->
+<div class="group flex flex-col md:flex-row items-start md:items-center gap-8 py-12 border-b border-outline-variant hover:bg-surface-container-low transition-colors px-4">
+<div class="font-headline text-8xl text-outline group-hover:text-tertiary transition-all duration-500 w-32">02</div>
+<div class="flex-1">
+<h3 class="font-headline text-4xl mb-2">STRATEGIC BLUEPRINT</h3>
+<p class="text-on-surface-variant max-w-xl">We engineer a comprehensive roadmap that maps creative execution directly to business objectives. No guesswork, only math.</p>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-4xl opacity-0 group-hover:opacity-100 transition-opacity">architecture</span>
+</div>
+</div>
+<!-- Step 03 -->
+<div class="group flex flex-col md:flex-row items-start md:items-center gap-8 py-12 border-b border-outline-variant hover:bg-surface-container-low transition-colors px-4">
+<div class="font-headline text-8xl text-outline group-hover:text-tertiary transition-all duration-500 w-32">03</div>
+<div class="flex-1">
+<h3 class="font-headline text-4xl mb-2">CREATIVE EXPLOSION</h3>
+<p class="text-on-surface-variant max-w-xl">Our designers and writers bring the strategy to life with high-voltage visuals and provocative messaging that breaks through the noise.</p>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-4xl opacity-0 group-hover:opacity-100 transition-opacity">bolt</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Closing CTA -->
+<section class="py-section-gap px-margin-desktop text-center relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="font-headline text-[10vw] leading-none mb-12">READY TO <span class="text-tertiary">SCALE?</span></h2>
+<div class="flex flex-col items-center gap-8">
+<button class="bg-tertiary text-on-tertiary font-headline text-5xl px-16 py-8 hover:bg-white hover:text-black transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-2xl">
+                    LET'S BUILD SOMETHING INCREDIBLE
+                </button>
+<div class="font-label text-sm tracking-[0.3em] uppercase opacity-50">ESTABLISHED 2024 / WORLDWIDE</div>
+</div>
+</div>
+</section>
+<!-- Footer Navigation Shell -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest full-width bottom-0 border-t border-outline-variant grid grid-cols-12 gap-gutter px-margin-desktop py-section-gap w-full">
+<div class="col-span-12 md:col-span-6 flex flex-col justify-between">
+<div class="font-display-xl text-display-xl text-on-surface-variant opacity-20 uppercase font-headline">AURELIA CREATIVE</div>
+<div class="text-label-mono text-on-surface-variant mt-12">© 2024 AURELIA CREATIVE. ALL RIGHTS RESERVED.</div>
+</div>
+<div class="col-span-12 md:col-span-3 mt-12 md:mt-0">
+<h4 class="font-headline text-4xl mb-8">FOLLOW</h4>
+<div class="flex flex-col space-y-4">
+<a class="text-on-surface-variant hover:text-tertiary transition-all font-label uppercase" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-tertiary transition-all font-label uppercase" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-tertiary transition-all font-label uppercase" href="#">Twitter</a>
+<a class="text-on-surface-variant hover:text-tertiary transition-all font-label uppercase" href="#">Vimeo</a>
+</div>
+</div>
+<div class="col-span-12 md:col-span-3 mt-12 md:mt-0">
+<h4 class="font-headline text-4xl mb-8">CONTACT</h4>
+<div class="text-on-surface-variant font-label uppercase space-y-4">
+<p class="">HELLO@AURELIA.CREATIVE</p>
+<p class="">+43 679 5673 9876</p>
+<p class="">VIENNA, AUSTRIA</p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+
+    <script src="cursor.js"></script>
+</body></html>
